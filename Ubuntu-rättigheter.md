@@ -5,9 +5,9 @@ User
 Group
 All
 
-Read
-Write
-Executable
+Read - 4
+Write - 2
+Executable - 1
 Directory
 
 chmod - UGA - 0-7 filnamn

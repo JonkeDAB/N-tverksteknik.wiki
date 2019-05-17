@@ -19,4 +19,4 @@
 * ls -la - visar innehållet i en mapp
 * Sudo - ger admin rättigheter
 * man kommando - manualen för kommandot
-* -help kommando - visar hur kommandot fungerar
+* --help kommando - visar hur kommandot fungerar
